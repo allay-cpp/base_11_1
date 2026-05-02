@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="GreetClient/GreetClient.vcxproj" Id="a205d3a6-1ed1-4bfb-8d58-366f245ed5ef" />
+  <Project Path="GreetStaticLibrary/GreetStaticLibrary.vcxproj" Id="5ec481da-6d44-4623-b37b-0b0c74d7e2c9" />
+</Solution>
